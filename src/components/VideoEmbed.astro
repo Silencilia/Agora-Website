@@ -1,0 +1,40 @@
+---
+/**
+ * A YouTube film at the width of the page margins, 16:9.
+ * Uses youtube-nocookie.com so no tracking cookies are set until it plays.
+ */
+interface Props {
+  /** YouTube link: watch?v=ID, youtu.be/ID, embed/ID or shorts/ID */
+  url: string;
+  title: string;
+}
+
+const { url, title } = Astro.props;
+
+const youtubeId = (link: string) => {
+  const u = new URL(link);
+  if (u.hostname.endsWith("youtu.be")) return u.pathname.slice(1).split("/")[0];
+  const v = u.searchParams.get("v");
+  if (v) return v;
+  const m = u.pathname.match(/\/(?:embed|shorts|live)\/([\w-]{11})/);
+  return m?.[1];
+};
+
+const id = youtubeId(url);
+if (!id || !/^[\w-]{11}$/.test(id)) {
+  throw new Error(`VideoEmbed: no YouTube video id in "${url}"`);
+}
+const src = `https://www.youtube-nocookie.com/embed/${id}?rel=0`;
+---
+
+<div class="aspect-video overflow-hidden bg-mist">
+  <iframe
+    class="block h-full w-full"
+    src={src}
+    title={title}
+    loading="lazy"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+  ></iframe>
+</div>

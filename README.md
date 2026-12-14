@@ -61,10 +61,11 @@ _Website/                       ← repo root = Astro project root
 4. Additional page images can be dropped into the same folder and referenced
    from the markdown body (`![caption](./photo.jpg)`).
 
-Frontmatter fields: `title`, `subtitle?`, `category` (professional | academic |
-personal | research), `year?`, `location?`, `status?`, `role?`,
-`collaborators?`, `awards?`, `cover`, `featured?` (main-page grid),
-`order` (gallery sort), `draft?` (hide).
+Frontmatter fields: `title`, `subtitle?`, `category?` (professional | academic |
+personal | research; shown as "Type", left out to hide it), `year?`,
+`location?`, `status?`, `role?`, `collaborators?`, `awards?`, `cover`,
+`video?` (YouTube link, shown after the intro text), `featured?`
+(main-page grid), `order` (gallery sort), `draft?` (hide).
 
 ## Fonts — Hanken Grotesk
 

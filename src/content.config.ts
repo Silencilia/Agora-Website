@@ -16,7 +16,8 @@ const projects = defineCollection({
     z.object({
       title: z.string(),
       subtitle: z.string().optional(),
-      category: z.enum(["professional", "academic", "personal", "research"]),
+      /** Shown as "Type" on the project page; leave out to hide it */
+      category: z.enum(["professional", "academic", "personal", "research"]).optional(),
       year: z.string().optional(),
       location: z.string().optional(),
       /** e.g. Built, Competition, Concept, Installation */
@@ -34,6 +35,11 @@ const projects = defineCollection({
       awards: z.array(z.string()).default([]),
       /** Index image shown in the gallery and as the page hero */
       cover: image(),
+      /**
+       * A YouTube link (watch?v=…, youtu.be/…, or embed/…). The film is
+       * shown after the intro text, before the gallery.
+       */
+      video: z.string().url().optional(),
       /** Shown in the selected-works grid on the main page */
       featured: z.boolean().default(false),
       /**

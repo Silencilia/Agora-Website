@@ -5,6 +5,7 @@ import { Image } from "astro:assets";
 import Base from "../../layouts/Base.astro";
 import ArrowIcon from "../../components/ArrowIcon.astro";
 import ProjectGallery from "../../components/ProjectGallery.astro";
+import VideoEmbed from "../../components/VideoEmbed.astro";
 
 export async function getStaticPaths() {
   const projects = (await getCollection("projects", ({ data }) => !data.draft))
@@ -38,7 +39,7 @@ const categoryLabel: Record<string, string> = {
 };
 
 const facts: [string, string | undefined][] = [
-  ["Type", categoryLabel[d.category]],
+  ["Type", d.category ? categoryLabel[d.category] : undefined],
   ["Status", d.status],
   ["Location", d.location],
   ["Year", d.year],
@@ -101,6 +102,12 @@ const factItems = facts.filter(([, value]) => value) as [string, string][];
               <Content />
             </div>
           </div>
+
+          {d.video && (
+            <div class="mx-auto px-6 pt-14 lg:px-40 xl:px-80 md:pt-20">
+              <VideoEmbed url={d.video} title={`${d.title} — film`} />
+            </div>
+          )}
         </>
       ) : (
         <>
@@ -151,6 +158,12 @@ const factItems = facts.filter(([, value]) => value) as [string, string][];
               <Content />
             </div>
           </div>
+
+          {d.video && (
+            <div class="mx-auto mb-14 px-6 lg:px-40 xl:px-80 md:mb-20">
+              <VideoEmbed url={d.video} title={`${d.title} — film`} />
+            </div>
+          )}
 
           <ProjectGallery slug={project.id} notes={d.notes} />
         </>
