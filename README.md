@@ -99,5 +99,5 @@ Derived from `Header and logo/AGORA_LOGO_light.ai`:
 
 ## Before deploying
 
-- Set the production domain in `astro.config.mjs` (`site`).
+- Production domain is `https://www.agoraarch.net` (`site` in `astro.config.mjs`).
 - Fill the `TODO` narratives in several `src/content/projects/*/index.md`.
