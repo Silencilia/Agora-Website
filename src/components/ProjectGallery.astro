@@ -4,6 +4,8 @@ import { Image } from "astro:assets";
 /** Text placed in the gallery right after one image (see content.config.ts). */
 export type GalleryNote = {
   after: string;
+  /** Show this note's image before another one ("g16") instead of in file-name order. */
+  before?: string;
   caption?: string;
   title?: string;
   subtitle?: string;
@@ -97,6 +99,14 @@ const entries: Entry[] = Object.entries(modules)
             : "auto";
     return { img: m.default, mode, key: file.replace(/[-.].*$/, "") };
   });
+// A note's `before` moves its image ahead of the named one.
+for (const { after, before } of notes) {
+  if (!before || before === after) continue;
+  const from = entries.findIndex((e) => e.key === after);
+  if (from < 0 || !entries.some((e) => e.key === before)) continue;
+  const [moved] = entries.splice(from, 1);
+  entries.splice(entries.findIndex((e) => e.key === before), 0, moved);
+}
 if (lead) entries.unshift({ img: lead, mode: "auto", key: "" });
 const images = entries.map((e) => e.img);
 

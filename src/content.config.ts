@@ -57,6 +57,8 @@ const projects = defineCollection({
         .array(
           z.object({
             after: z.string(),
+            /** Show this note's image before another one ("g16") instead of in file-name order */
+            before: z.string().optional(),
             caption: z.string().optional(),
             title: z.string().optional(),
             subtitle: z.string().optional(),

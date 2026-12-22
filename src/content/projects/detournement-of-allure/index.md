@@ -1,5 +1,5 @@
 ---
-title: Détournement of Allure
+title: Faena Commons
 subtitle: Miami Beach oceanfront development
 year: "2026"
 location: Miami Beach, FL, US
@@ -12,7 +12,7 @@ order: 90
 # Image texts from the Faena Reshaped booklet (_Rebuild/Booklet/Faena
 # Reshaped.indd, A3, 2026), placed after the gallery image each one belongs
 # to there. Renderings (Projects/Miami Studio/1-8_*): main.jpg = 1, g05 = 2,
-# g15a-g15d = 3-6, g16 = 7, g17 = 8.
+# g15a-g15d = 3-6, g16 = 7, g17 = 8 (g17 is shown before g16, see `before`).
 notes:
   - after: g01
     title: "Miami Beach: Paradise Lost of Public Life?"
@@ -110,17 +110,18 @@ notes:
     title: Exhibition Hall
     text: |-
       The skylit exhibition hall unfolds in a linear fashion along the outdoor circular park of the Halo. In a few spontaneous cascades, it reveals the Halo's elevational shift across the eastern and western sides of the site.
-  - after: g16
-    caption: Waterfront View
   - after: g17
+    before: g16
     beside: 0.64
     align: end
     title: Guestroom Outlook
     text: |-
       As the Halo traces around the site, hotel guestrooms gain premium view points to the leisure space it carries. As the balcony becomes a proscenium of the urban stage, the guests can enjoy the best of Miami urban living at their doorstep.
+  - after: g16
+    caption: Waterfront View
 ---
 
-Faena Reshaped is a speculative proposal that reimagines the Faena District in Mid-Beach, Miami Beach, as one connected district rather than a collection of private enclaves. The project replans six street blocks along Collins Avenue, from 33rd to 36th Street, and ties them together with the Halo, an elevated ring of civic space that opens the district to the city.
+Faena Commons is a speculative proposal that reimagines the Faena District in Mid-Beach, Miami Beach, as one connected district rather than a collection of private enclaves. The project replans six street blocks along Collins Avenue, from 33rd to 36th Street, and ties them together with the Halo, an elevated ring of civic space that opens the district to the city.
 
 Miami Beach is celebrated for its beaches, bars, clubs and tropical flair, but what underlies all of them is a vibrant social life. Over the past two decades, the Faena District has become one of the city's architectural spotlights, where restored heritage hotels sit alongside contemporary works by Foster + Partners and OMA. Yet like much of the beachfront, it has grown property by property, with each hotel and condominium planned as its own island. The result is an archipelago of exclusive enclaves that leaves the public realm fragmented and cuts the beach, the city's living room, off from the street. Residents pay a premium to live by the sea, then go elsewhere to find the social life their isolation denies them.
 
@@ -134,4 +135,4 @@ The Halo embeds civic programs along its floating park. A suspended auditorium h
 
 The scheme is designed to work commercially as well as civically. The Halo forms an urban destination that drives visitor traffic past connected retails and F&B programs, rewarding properties that open their doors and share their programming. Each property keeps its own entrances and operations, so hotels and residences can run independently. Guestrooms gain views onto an active landscape, gaining added value.
 
-Faena Reshaped proposes a participatory model for beachfront development, in which civic spaces anchor public life and the properties around them both contribute to it and benefit from it. It turns a row of private islands into a living room open to the city, and a playground where guests and residents find the best of Miami at their doorstep.
+Faena Commons proposes a participatory model for beachfront development, in which civic spaces anchor public life and the properties around them both contribute to it and benefit from it. It turns a row of private islands into a living room open to the city, and a playground where guests and residents find the best of Miami at their doorstep.
