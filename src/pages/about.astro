@@ -21,6 +21,13 @@ const exhibitions = [
   "ITSLIQUID Canvas Art Fair — ELEMENTS, London, 2025",
   "A’ Design Award Exhibition — Sala Bianco del Teatro, Como, 2025",
 ];
+
+const press = [
+  {
+    text: "Faena Commons, Miami Beach — e-architect, 2026",
+    href: "https://www.e-architect.com/miami/faena-commons-mid-beach",
+  },
+];
 ---
 
 <Base title="About">
@@ -96,6 +103,20 @@ const exhibitions = [
         <h2 class="eyebrow">Exhibitions</h2>
         <ul class="mt-5 space-y-2 text-sm text-ink/70">
           {exhibitions.map((item) => <li>{item}</li>)}
+        </ul>
+
+        <h2 class="eyebrow mt-12">Press</h2>
+        <ul class="mt-5 space-y-2 text-sm text-ink/70">
+          {press.map((item) => (
+            <li>
+              <a
+                class="underline decoration-line underline-offset-2 transition-colors hover:text-brand"
+                href={item.href}
+                target="_blank"
+                rel="noopener"
+              >{item.text}</a>
+            </li>
+          ))}
         </ul>
       </div>
     </div>
